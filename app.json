@@ -1,0 +1,82 @@
+{
+  "expo": {
+    "name": "PlantMate",
+    "slug": "plantmate",
+    "version": "1.0.0",
+    "scheme": "plantmate",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "runtimeVersion": {
+      "policy": "sdkVersion"
+    },
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#F8F4EF"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.plantmate.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "PlantMate uses your camera to take photos of plants for identification and health checks.",
+        "NSPhotoLibraryUsageDescription": "PlantMate needs access to your photo library so you can choose plant photos."
+      }
+    },
+    "android": {
+      "package": "com.plantmate.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#F8F4EF",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.READ_MEDIA_IMAGES",
+        "android.permission.RECORD_AUDIO",
+        "android.permission.CAMERA",
+        "android.permission.READ_MEDIA_IMAGES",
+        "android.permission.RECORD_AUDIO"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      "expo-splash-screen",
+      "expo-font",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "PlantMate accesses your photos to let you identify and track your plants.",
+          "cameraPermission": "PlantMate uses the camera to photograph your plants."
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "color": "#2D6A4F"
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "7c265947-0e97-4e95-a1fc-f6d793baecba"
+      }
+    },
+    "owner": "saumya31",
+    "updates": {
+      "url": "https://u.expo.dev/7c265947-0e97-4e95-a1fc-f6d793baecba"
+    }
+  }
+}
